@@ -1,0 +1,2 @@
+{ "name": "Finanças da Família", "short_name": "Finanças", "start_url": "/", "display": "standalone",
+  "background_color": "#0f172a", "theme_color": "#0f172a", "icons": [{ "src": "/icone.svg", "sizes": "any", "type": "image/svg+xml" }] }
